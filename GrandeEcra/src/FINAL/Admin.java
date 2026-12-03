@@ -495,13 +495,7 @@ public class Admin {
             }
             sc.close();
 
-            if (filmStats[0] == 0) {
-                System.out.println("\n***************************************");
-                System.out.println("***************************************\n");
-            } else {
-                System.out.println("\n=======================================\n");
-                System.out.println("\n=======================================\n");
-            }
+
         } catch (FileNotFoundException exc) {
             System.out.println("no file");
         }
