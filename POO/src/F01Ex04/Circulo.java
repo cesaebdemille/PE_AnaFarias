@@ -9,7 +9,7 @@ public class Circulo {
 private double raio;
 private String cor;
 
-
+//CONSTRUTOR = encarar como uma caderneta ou BI
 //OBJETO nome(TYPE var, TYPE var...
     public Circulo(String cor, double raio) {
         this.cor = cor;
@@ -23,6 +23,7 @@ private String cor;
     public String getCor() {
         return cor;
     }
+    //CORnova?
 
     public void setRaio(double raio) {
         this.raio = raio;
@@ -32,12 +33,13 @@ private String cor;
         this.cor = cor;
     }
 
+    //funcionava sem .this
     public double calcularArea(){
-        double area = 2* raio *raio * (3.14);
+        double area = 2* this.raio *this.raio * (3.14);
         return area;
     }
     public double calcularPerimetro(){
-        double perimetro =  raio *raio * (3.14);
+        double perimetro =  this.raio *this.raio * (3.14);
         return perimetro;
     }
 

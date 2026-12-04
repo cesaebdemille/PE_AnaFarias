@@ -62,11 +62,11 @@ private     String isbn;
     }
 
     public void exibirDetalhes( ){
-        System.out.println(titulo);
-        System.out.println(autor);
-        System.out.println(categoria);
-        System.out.println(numeroPaginas);
-        System.out.println(isbn);
+        System.out.println("TITULO " +titulo);
+        System.out.println("AUTOR " +autor);
+        System.out.println("CATEGORIA " +categoria);
+        System.out.println("PAGINAS " +numeroPaginas);
+        System.out.println("ISBN " +isbn);
         System.out.println(" ");
     }
 
